@@ -1,0 +1,66 @@
+TRIDEX — RECURSOS GRÁFICOS PARA LANDING PAGE
+==========================================
+
+Paquete de imágenes independiente del HTML. Las fotos están codificadas en WebP
+para rendimiento web; las marcas y los iconos se entregan en PNG. Todos los
+recursos usan sRGB.
+
+RUTAS RELATIVAS Y USO
+assets/img/hero-escritorio.webp
+  Portada de 1672 x 941 px, con espacio oscuro a la izquierda para el encabezado
+  en HTML y la CTA. Usar fondo #111214 y object-fit: cover o background-size: cover.
+  Alt: Escena conceptual de fabricación 3D y variedad de piezas personalizadas.
+
+assets/img/hero-movil.webp
+  Recorte móvil 900 x 855 px. Mostrar debajo del encabezado y el botón en pantallas
+  estrechas; no superponer texto sobre los productos.
+
+SERVICIOS (627 x 418 px; relación 3:2)
+assets/img/servicio-diseno-desarrollo.webp
+  Alt: Modelo CAD de una carcasa personalizada en pantalla.
+assets/img/servicio-prototipado.webp
+  Alt: Calibrador digital midiendo un prototipo técnico.
+assets/img/servicio-fabricacion-3d.webp
+  Alt: Boquilla depositando filamento naranja en una carcasa.
+
+APLICACIONES (627 x 418 px; relación 3:2)
+assets/img/aplicacion-piezas-funcionales.webp
+  Alt: Ejemplos conceptuales de guías, adaptadores y sujetadores.
+assets/img/aplicacion-productos-personalizados.webp
+  Alt: Organizador de escritorio de diseño personalizado.
+assets/img/aplicacion-prototipos-carcasas.webp
+  Alt: Carcasa electrónica con tapa ventilada desmontable.
+
+MARCA
+assets/branding/logo-horizontal.png (800 x 224 px)
+  Encabezado y pie; fondo grafito oscuro incorporado (no transparente).
+  Alt: TRIDEX.
+assets/branding/logo-avatar.png (640 x 640 px)
+  Logo cuadrado de perfil.
+assets/branding/isotipo.png (256 x 256 px)
+  Símbolo corporativo aislado, fondo grafito.
+assets/branding/favicon-32.png (32 x 32 px)
+assets/branding/apple-touch-icon.png (180 x 180 px)
+  Vincular ambos en el head según corresponda.
+
+PROCESO (98 x 72 px, PNG con fondo oscuro)
+assets/iconos/paso-idea.png
+assets/iconos/paso-evaluacion.png
+assets/iconos/paso-cotizacion.png
+assets/iconos/paso-fabricacion.png
+  Son iconos rasterizados del concepto; utilizarlos a tamaño nativo o menor.
+  Si el texto de cada paso ya etiqueta la imagen, emplear alt="" para evitar
+  redundancia.
+
+REFERENCIA
+referencia/landing-tridex.png
+  Captura de la maqueta gráfica; no debe insertarse como página completa.
+
+RECOMENDACIONES DE IMPLEMENTACIÓN
+- Grafito #111214, naranja #FF6515, blanco #FFFFFF.
+- Mantener textos, títulos, botones y menú en HTML semántico, no como imágenes.
+- Cargar primero la portada; aplicar loading="lazy" a tarjetas inferiores.
+- Definir width y height de cada imagen para reducir desplazamientos de layout.
+- Las ilustraciones son generadas y representan ejemplos conceptuales de servicios
+  y aplicaciones, no certifican productos fabricados ni inventario real.
+- El paquete no contiene código HTML ni un formulario de cotización funcional.

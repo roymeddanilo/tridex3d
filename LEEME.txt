@@ -1,0 +1,15 @@
+TRIDEX — Landing page
+---------------------
+Abre index.html en un navegador o publica la carpeta completa en tu hosting.
+No cambies la ubicación de assets/, css/ ni js/ porque index.html usa rutas relativas.
+
+El sitio utiliza HTML, CSS y JavaScript sin dependencias externas ni backend.
+El formulario envía la solicitud por WhatsApp al número 3124627338.
+No existe servidor propio: al pulsar Enviar solicitud se abre WhatsApp con
+el mensaje ya redactado. Las fotos, bocetos o archivos STL/STEP se adjuntan
+después en ese chat.
+
+Para recepción de solicitudes en un servidor, conecta tu backend y
+agrega la política de tratamiento de datos aplicable.
+Las fotografías son ejemplos conceptuales de aplicaciones, no fotografías
+de un inventario o casos de clientes reales.

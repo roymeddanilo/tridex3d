@@ -1,0 +1,29 @@
+# Sistema
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Secretos y entorno
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Temporales y previews locales
+*.tmp
+*.log
+_hero_preview.jpg
+~$*
+
+# Dependencias
+node_modules/
