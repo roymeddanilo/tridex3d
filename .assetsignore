@@ -1,0 +1,11 @@
+# Evita publicar configuración y metadatos de despliegue como assets públicos.
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+.gitignore
+.assetsignore
+.git
+.wrangler
+.dev.vars
+.dev.vars.*
+_hero_preview.jpg

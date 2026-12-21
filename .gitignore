@@ -27,3 +27,9 @@ _hero_preview.jpg
 
 # Dependencias
 node_modules/
+
+# Wrangler
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
