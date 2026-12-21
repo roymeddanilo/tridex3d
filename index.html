@@ -4,11 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111214">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="description" content="TRIDEX: diseño, desarrollo, prototipado y fabricación 3D a medida en Villavicencio, Colombia. Cuéntanos tu proyecto.">
+  <link rel="canonical" href="https://www.tridex3d.tech/">
   <meta property="og:title" content="TRIDEX | Impresión y desarrollo 3D">
   <meta property="og:description" content="Transformamos tus ideas en soluciones reales. Diseño, prototipado y fabricación 3D a medida.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
+  <meta property="og:url" content="https://www.tridex3d.tech/">
+  <meta property="og:image" content="https://www.tridex3d.tech/assets/img/hero-escritorio.webp">
   <meta name="twitter:card" content="summary_large_image">
   <title>TRIDEX | Impresión y desarrollo 3D</title>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/branding/favicon-32.png">
@@ -175,6 +179,9 @@
         </a>
         <span>Impresión y desarrollo 3D</span>
       </div>
+      <nav class="footer-links" aria-label="Enlaces legales">
+        <a href="privacidad.html">Privacidad</a>
+      </nav>
       <small>© 2027 TRIDEX</small>
     </div>
   </footer>
@@ -187,7 +194,7 @@
       </div>
       <button class="close" type="button" aria-label="Cerrar" id="close-quote">×</button>
     </div>
-    <form id="quote-form" class="quote-form" novalidate>
+    <form id="quote-form" class="quote-form" method="dialog" novalidate>
       <div class="fields">
         <label>
           Nombre
@@ -196,7 +203,7 @@
         </label>
         <label>
           Contacto
-          <input name="contacto" autocomplete="email" required maxlength="120" placeholder="Correo o teléfono">
+          <input name="contacto" autocomplete="on" required maxlength="120" placeholder="Correo o teléfono">
           <span class="field-error" data-error-for="contacto"></span>
         </label>
       </div>
@@ -204,10 +211,10 @@
         Servicio
         <select name="servicio" required>
           <option value="" disabled selected>Selecciona un servicio</option>
-          <option>Diseño y desarrollo 3D</option>
-          <option>Prototipado</option>
-          <option>Fabricación 3D</option>
-          <option>No estoy seguro</option>
+          <option value="Diseño y desarrollo 3D">Diseño y desarrollo 3D</option>
+          <option value="Prototipado">Prototipado</option>
+          <option value="Fabricación 3D">Fabricación 3D</option>
+          <option value="No estoy seguro">No estoy seguro</option>
         </select>
         <span class="field-error" data-error-for="servicio"></span>
       </label>
@@ -217,10 +224,19 @@
         <span class="field-error" data-error-for="descripcion"></span>
       </label>
       <p class="quote-hint">Si tienes fotos, bocetos o archivos STL/STEP, podrás enviarlos por WhatsApp junto con la solicitud.</p>
+      <label class="consent">
+        <input name="consentimiento" type="checkbox" required>
+        <span>Autorizo el tratamiento de mis datos para gestionar esta cotización.</span>
+      </label>
+      <p class="quote-hint">Consulta la <a href="privacidad.html">política de privacidad</a>.</p>
+      <span class="field-error" data-error-for="consentimiento"></span>
       <div class="form-actions">
         <button class="btn btn-primary" type="submit">Enviar solicitud</button>
       </div>
       <p class="status" id="quote-status" role="status" aria-live="polite"></p>
+      <noscript>
+        <p class="quote-hint">Activa JavaScript para enviar la solicitud, o escribe a TRIDEX por WhatsApp al 312 462 7338.</p>
+      </noscript>
     </form>
   </dialog>
 

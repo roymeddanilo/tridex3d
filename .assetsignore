@@ -1,4 +1,4 @@
-# Evita publicar configuración y metadatos de despliegue como assets públicos.
+# Evita publicar configuración, notas internas y material fuente.
 wrangler.jsonc
 wrangler.json
 wrangler.toml
@@ -9,3 +9,8 @@ wrangler.toml
 .dev.vars
 .dev.vars.*
 _hero_preview.jpg
+LEEME.txt
+IMAGENES
+IMAGENES/**
+*.md
+
