@@ -23,6 +23,7 @@ secrets.json
 *.tmp
 *.log
 _hero_preview.jpg
+_zip_extract_temp/
 ~$*
 
 # Dependencias

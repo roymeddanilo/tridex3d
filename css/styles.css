@@ -417,7 +417,8 @@ h3 {
 .application {
   position: relative;
   aspect-ratio: 3 / 2;
-  min-height: 190px;
+  min-width: 0;
+  min-height: 0;
   isolation: isolate;
 }
 
@@ -788,8 +789,12 @@ textarea {
     width: calc(100% - 40px);
   }
 
+  .nav {
+    gap: 18px;
+  }
+
   .navlinks {
-    gap: 20px;
+    gap: 16px;
   }
 
   .brand img {
@@ -1018,6 +1023,279 @@ textarea {
   .quote-form {
     padding-left: 18px;
     padding-right: 18px;
+  }
+}
+
+/* Portafolio: estilos aislados. Reutilizan tokens y botones de TRIDEX. */
+.tridex-portfolio {
+  --pf-primary: var(--primary, #ff6515);
+  --pf-surface: var(--surface, #18191b);
+  --pf-border: var(--border, #353638);
+  --pf-muted: var(--muted, #c2c4c7);
+  --pf-radius: var(--radius, 16px);
+}
+
+.tridex-portfolio__heading {
+  margin-bottom: 23px;
+}
+
+.tridex-portfolio__heading h2 {
+  margin: 7px 0 7px;
+}
+
+.tridex-portfolio__heading > p:last-child {
+  max-width: 69ch;
+  color: var(--pf-muted);
+}
+
+.tridex-portfolio__eyebrow {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  color: #ff9b67;
+  line-height: 1.4;
+}
+
+.tridex-portfolio__featured {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  border: 1px solid var(--pf-border);
+  background: var(--pf-surface);
+  border-radius: var(--pf-radius);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.tridex-portfolio figure {
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  background: #17181b;
+}
+
+.tridex-portfolio__featured-media {
+  min-height: 310px;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at center, #424448 0, #17181b 72%);
+}
+
+.tridex-portfolio__featured-clip {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.tridex-portfolio__featured-media img {
+  position: absolute;
+  width: auto;
+  max-width: none;
+  height: 151%;
+  left: 50%;
+  top: -26%;
+  transform: translateX(-50%);
+  object-fit: contain;
+}
+
+.tridex-portfolio__caption {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  z-index: 1;
+  max-width: calc(100% - 24px);
+  border: 1px solid #ffffff30;
+  border-radius: 6px;
+  padding: 5px 8px;
+  background: #101113eb;
+  color: #e2e3e5;
+  font-size: 0.71rem;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
+.tridex-portfolio__featured-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 30px clamp(25px, 4vw, 46px);
+  gap: 12px;
+}
+
+.tridex-portfolio__featured-content h3 {
+  font-size: clamp(1.45rem, 3vw, 2.05rem);
+  margin: 0;
+  letter-spacing: -0.035em;
+}
+
+.tridex-portfolio__project-brand {
+  font-size: 0.85rem;
+  color: #f0f0f0;
+  font-weight: 650;
+}
+
+.tridex-portfolio__featured-content > p:not(.tridex-portfolio__eyebrow):not(.tridex-portfolio__project-brand) {
+  color: var(--pf-muted);
+  max-width: 52ch;
+}
+
+.tridex-portfolio__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 1px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+
+.tridex-portfolio__tags li {
+  border: 1px solid var(--pf-border);
+  padding: 5px 9px;
+  border-radius: 6px;
+  color: #e1e1e3;
+  font-size: 0.76rem;
+}
+
+.tridex-portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tridex-portfolio__card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--pf-border);
+  border-radius: var(--pf-radius);
+  overflow: hidden;
+  background: var(--pf-surface);
+}
+
+.tridex-portfolio__media {
+  aspect-ratio: 3 / 2;
+}
+
+.tridex-portfolio__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tridex-portfolio__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 19px 18px 20px;
+  gap: 8px;
+}
+
+.tridex-portfolio__body h3 {
+  margin: 0;
+  line-height: 1.17;
+}
+
+.tridex-portfolio__body > p:not(.tridex-portfolio__eyebrow) {
+  color: var(--pf-muted);
+  font-size: 0.94rem;
+  line-height: 1.5;
+  margin-bottom: 9px;
+}
+
+.tridex-portfolio__button {
+  align-self: stretch;
+  justify-content: center;
+  margin-top: auto;
+  border-color: #6a6b6e;
+  background: transparent;
+}
+
+.tridex-portfolio__button:hover {
+  border-color: var(--pf-primary);
+  background: #ff651511;
+}
+
+.tridex-portfolio__note {
+  font-size: 0.79rem;
+  color: var(--pf-muted);
+  line-height: 1.5;
+  margin: 12px 0 0;
+}
+
+.tridex-portfolio button:focus-visible {
+  outline: 3px solid #ffb68d;
+  outline-offset: 3px;
+}
+
+@media (max-width: 950px) {
+  .tridex-portfolio__featured-media {
+    min-height: 280px;
+  }
+
+  .tridex-portfolio__grid {
+    gap: 14px;
+  }
+
+  .tridex-portfolio__body {
+    padding: 15px 14px;
+  }
+
+  .tridex-portfolio__featured-content {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 680px) {
+  .tridex-portfolio__heading {
+    margin-bottom: 17px;
+  }
+
+  .tridex-portfolio__featured {
+    grid-template-columns: 1fr;
+    margin-bottom: 15px;
+  }
+
+  .tridex-portfolio__featured-media {
+    min-height: 0;
+    display: block;
+  }
+
+  .tridex-portfolio__featured-clip {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 1.18;
+  }
+
+  .tridex-portfolio__featured-media .tridex-portfolio__caption {
+    position: static;
+    max-width: none;
+    background: #17181b;
+    border: 0;
+    border-radius: 0;
+    padding: 8px 12px;
+  }
+
+  .tridex-portfolio__featured-content {
+    padding: 20px 17px;
+  }
+
+  .tridex-portfolio__featured-content .btn {
+    width: 100%;
+  }
+
+  .tridex-portfolio__grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .tridex-portfolio__body {
+    padding: 16px;
+  }
+
+  .tridex-portfolio__note {
+    margin-top: 13px;
   }
 }
 

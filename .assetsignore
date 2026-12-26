@@ -9,8 +9,12 @@ wrangler.toml
 .dev.vars
 .dev.vars.*
 _hero_preview.jpg
+_zip_extract_temp
+_zip_extract_temp/**
 LEEME.txt
 IMAGENES
 IMAGENES/**
 *.md
+VISTA_PREVIA.html
+PRUEBAS.txt
 

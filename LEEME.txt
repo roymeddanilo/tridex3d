@@ -13,3 +13,8 @@ Para recepción de solicitudes en un servidor, conecta tu backend y
 agrega la política de tratamiento de datos aplicable.
 Las fotografías son ejemplos conceptuales de aplicaciones, no fotografías
 de un inventario o casos de clientes reales.
+
+La sección Portafolio muestra proyectos desarrollados. La ristra de Llano Snacks
+usa el registro visual del proyecto. Los otros tres recursos son vistas del
+modelo 3D (CAD), no fotografías de fabricación. No representan catálogo de
+stock, precio fijo ni disponibilidad inmediata.
